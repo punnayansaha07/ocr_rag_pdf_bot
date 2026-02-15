@@ -1,0 +1,24 @@
+# Core RAG framework
+langchain
+langchain-core
+langchain-community
+
+# Vector database
+chromadb
+
+# Embeddings
+sentence-transformers
+transformers
+torch
+
+# OCR
+pytesseract
+pdf2image
+Pillow
+
+# PDF handling
+pypdf
+
+# Environment & utilities
+python-dotenv
+tqdm
